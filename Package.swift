@@ -2,7 +2,7 @@
 // The swift-tools-version declares the minimum version of Swift required to build this package.
 
 import PackageDescription
-let mobilisten_version = "v11.2.0"
+let mobilisten_version = "11.2.0"
 let package = Package(
     name: "Mobilisten",
     platforms: [
