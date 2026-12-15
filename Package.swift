@@ -2,7 +2,7 @@
 // The swift-tools-version declares the minimum version of Swift required to build this package.
 
 import PackageDescription
-let mobilisten_version = "11.2.0"
+let mobilisten_version = "11.2.1"
 let package = Package(
     name: "Mobilisten",
     platforms: [
@@ -30,7 +30,7 @@ let package = Package(
         .binaryTarget(
             name: "Mobilisten",
             url: "https://github.com/zoho/SalesIQ-Mobilisten-iOS-SP/releases/download/\(mobilisten_version)/MobilistenMain.zip",
-            checksum: "84c7d55553039c2419ffc6d26baac5d784fd7fbff05f47a44acb931078f9bc38"),
+            checksum: "e873524525b6558c9ecda0d3789118e9e6de056cbf011675109cee3ca27f66d3"),
         .binaryTarget(
             name: "MobilistenCore",
             path: "Frameworks/MobilistenCore.zip"),

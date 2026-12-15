@@ -1,6 +1,6 @@
 [![Platform](https://img.shields.io/badge/platforms-iOS-orange.svg)](https://github.com/zoho/SalesIQ-Mobilisten-iOS-SP)
 [![SupportedLanguages](https://img.shields.io/badge/languages-Swift%20%7C%20%20ObjectiveC-green.svg)](https://www.zoho.com/salesiq/help/developer-guides/mobilisten/ios/intro)
-[![Version](https://img.shields.io/badge/version-11.2.0-blue.svg)](https://github.com/zoho/SalesIQ-Mobilisten-iOS-SP/releases/tag/11.2.0)
+[![Version](https://img.shields.io/badge/version-11.2.1-blue.svg)](https://github.com/zoho/SalesIQ-Mobilisten-iOS-SP/releases/tag/11.2.1)
 
 # Swift Package for SalesIQ Mobilisten iOS SDK
 
@@ -19,7 +19,7 @@ Mobilisten supports iOS 15 and later.
 
 1. In Xcode, open **File → Add Package Dependencies…** (or the **Package Dependencies** tab of your project settings).
 2. Enter `https://github.com/zoho/SalesIQ-Mobilisten-iOS-SP` as the package URL and click **Add Package**.
-3. Choose the latest release (`11.2.0`) under **Dependency Rule**.
+3. Choose the latest release (`11.2.1`) under **Dependency Rule**.
 4. Under **Choose Package Products**, assign each product to the target that needs it (see below) and click **Add Package**.
 5. The installation is now complete 🎉 🥳
 
@@ -42,8 +42,8 @@ You can also add the Mobilisten frameworks to your project manually:
 
 | Zip | Contains | Download |
 | --- | --- | --- |
-| Mobilisten | `Mobilisten` with its three core libraries `MobilistenCore`, `MobilistenCallsCore` and `AVCallKitBridge`, plus `MobilistenNotification` and `MobilistenNotificationContent` | [Download](https://github.com/zoho/SalesIQ-Mobilisten-iOS-SP/releases/download/11.2.0/Mobilisten.zip) |
-| MobilistenCalls | `MobilistenCalls` and its dependencies (only if you use audio call support) | [Download](https://github.com/zoho/SalesIQ-Mobilisten-iOS-SP/releases/download/11.2.0/MobilistenCalls.zip) |
+| Mobilisten | `Mobilisten` with its three core libraries `MobilistenCore`, `MobilistenCallsCore` and `AVCallKitBridge`, plus `MobilistenNotification` and `MobilistenNotificationContent` | [Download](https://github.com/zoho/SalesIQ-Mobilisten-iOS-SP/releases/download/11.2.1/Mobilisten.zip) |
+| MobilistenCalls | `MobilistenCalls` and its dependencies (only if you use audio call support) | [Download](https://github.com/zoho/SalesIQ-Mobilisten-iOS-SP/releases/download/11.2.1/MobilistenCalls.zip) |
 
 1. Download the Mobilisten zip, and the MobilistenCalls zip if you need audio calls, then extract them.
 2. Drag the `.xcframework` bundles into your project, matching the same target mapping as the table above:
